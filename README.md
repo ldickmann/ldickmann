@@ -1,201 +1,111 @@
-<!-- ════════════════════════════════════════════════════════════
-     Lucas E. Dickmann · GitHub Profile README
-     Theme: Evolved Green (#007A00 → #00C853) on dark (#0D1117)
-     ════════════════════════════════════════════════════════════ -->
+<!-- Lucas E. Dickmann · README do perfil do GitHub
+     Tema: verde (#007A00 → #00C853) sobre escuro (#0D1117) -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:007A00,50:00A82D,100:00C853&height=200&section=header&text=Lucas%20E.%20Dickmann&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=Full%20Stack%20Developer%20%C2%B7%20React%20%C2%B7%20Next.js%20%C2%B7%20Node.js%20%C2%B7%20TypeScript&descSize=17&descAlignY=76" alt="Banner — Lucas E. Dickmann, Full Stack Developer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:007A00,50:00A82D,100:00C853&height=180&section=header&text=Lucas%20E.%20Dickmann&fontSize=46&fontColor=ffffff&animation=fadeIn&desc=Desenvolvedor%20Front-End%20%C2%B7%20React%20%C2%B7%20Next.js%20%C2%B7%20TypeScript%20%C2%B7%20Tailwind%20CSS&descSize=17&descAlignY=76" alt="Lucas E. Dickmann — Desenvolvedor Front-End" width="100%" />
 </div>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=ldickmann&label=Profile+views&color=007A00&style=flat" alt="Profile views" />
-  <a href="https://github.com/ldickmann?tab=followers">
-    <img src="https://img.shields.io/github/followers/ldickmann?label=Followers&style=flat&color=007A00" alt="GitHub followers" />
-  </a>
-  <a href="https://belezuura.com.br">
-    <img src="https://img.shields.io/badge/E--commerce-in%20production-00C853?style=flat" alt="E-commerce in production" />
-  </a>
+  <a href="https://www.linkedin.com/in/lucasdickmann"><img src="https://img.shields.io/badge/LinkedIn-lucasdickmann-007A00?style=flat-square" alt="LinkedIn: lucasdickmann" /></a>
+  <a href="mailto:ldickmann12@gmail.com"><img src="https://img.shields.io/badge/E--mail-ldickmann12%40gmail.com-007A00?style=flat-square" alt="E-mail: ldickmann12@gmail.com" /></a>
+  <a href="https://www.credly.com/users/lucasdickmann"><img src="https://img.shields.io/badge/Credly-certifica%C3%A7%C3%B5es-007A00?style=flat-square" alt="Certificações no Credly" /></a>
+  <a href="https://belezuura.com.br"><img src="https://img.shields.io/badge/Belezuura-em%20produ%C3%A7%C3%A3o-00C853?style=flat-square" alt="Belezuura, e-commerce em produção" /></a>
 </div>
 
 <br />
 
-## 🧭 About Me
+## Sobre
 
-Full-Stack Developer with **real production experience** — I'm co-founder of [**Belezuura**](https://belezuura.com.br), a beauty & fashion e-commerce in Brazil, where I led the migration from Wix Headless to a **100% Shopify Headless architecture** (Next.js 16 · React 19 · TypeScript · Tailwind CSS 4) in 9 months — **without a single minute of downtime**.
+Sou Desenvolvedor Front-End na [**Belezuura**](https://belezuura.com.br), e-commerce brasileiro de beleza e moda. A loja roda em arquitetura **Shopify Headless**: Next.js 16, React 19, TypeScript e Tailwind CSS 4.
 
-Before tech, I spent almost 8 years managing real-estate registration processes — 500+ cases, hard legal deadlines, zero margin for error. That background is why I translate business requirements directly into software.
+Antes da tecnologia, trabalhei quase 8 anos como despachante e assessor imobiliário em Blumenau: mais de 500 processos de registro de imóveis, todos com prazo legal. Vem daí o hábito de entender a regra de negócio antes de abrir o editor.
 
-```typescript
-const lucas = {
-  location: "Navegantes — Santa Catarina, Brazil 🇧🇷",
-  role: "Full-Stack Developer & Co-Founder @ Belezuura",
-  education: "Systems Analysis & Development — UNIVALI (Dec 2026)",
-  production: {
-    frontend: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4"],
-    backend: ["Node.js", "Express", "Prisma", "PostgreSQL", "Supabase (RLS)"],
-    commerce: ["Shopify APIs (Storefront · Customer Account)", "OAuth 2.0 + PKCE"],
-  },
-  aiAugmented: ["Claude Code", "GitHub Copilot", "MCP", "Prompt Engineering"],
-  languages: { portuguese: "native", english: "technical", german: "basic" },
-  funFact: "8 years handling notary deadlines taught me: production can't go down",
-};
-```
+IA entra como ferramenta do meu trabalho de front-end. Uso Claude Code todos os dias, com harness engineering e loop engineering, servidores MCP e engenharia de prompt.
 
-### ⚡ Impact I've shipped
+- **Local:** Blumenau, SC
+- **Formação:** Tecnólogo em Análise e Desenvolvimento de Sistemas, UNIVALI (2024–2026, colação de grau em fev/2027)
+- **Idiomas:** português nativo · inglês para leitura técnica (em estudo) · alemão básico
 
-- 🛒 **Zero-downtime headless migration**: rebuilt a live e-commerce on Shopify Headless — Storefront, Cart & Customer Account APIs with OAuth 2.0 + PKCE, checkout spanning 3 domains (storefront → Shopify → Mercado Pago).
-- 📈 **Growth engineering**: technical SEO (dynamic sitemaps, modular robots, SSR/SSG), LGPD-compliant tracking (Google Consent Mode v2), Meta Pixel + GA4 + Merchant Center — restored paid-media attribution across the full funnel.
-- 🚀 **Intern → Junior in 25 days** at Lesco Revestimentos, after cutting the priority backlog by **~60%** in the first month with AI-augmented workflows under strict code review.
-- ⚡ **+15% performance** and **−8% load time** refactoring Vue.js/Quasar apps; **+40% mobile usability** and **+35% organic indexing** on WCAG-compliant freelance work.
-- 🏥 **E-ReceitaSUS v1.1.0**: my own open-source digital prescription system for Brazil's public health system — Flutter app + Node.js/TypeScript API, JWT/JWKS auth, Row Level Security, 3 CI/CD pipelines and a documented security audit (LGPD).
+## Disponível para
 
-<br />
+- **Vagas de Desenvolvedor Front-End** (júnior ou pleno): remoto no Brasil, ou presencial/híbrido em Blumenau e região.
+- **Projetos sob demanda pela DLK Systems**, meu trabalho como autônomo: sites institucionais, landing pages e lojas headless.
 
-## 🛠️ Tech Stack
-
-<div align="center">
+## Stack
 
 | | |
 |---|---|
-| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,python,dart" height="40" alt="TypeScript, JavaScript, Python, Dart" /> |
-| **Front-end** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vue,sass,flutter" height="40" alt="React, Next.js, Tailwind, Vue, Sass, Flutter" /> |
-| **Back-end & Data** | <img src="https://skillicons.dev/icons?i=nodejs,express,prisma,postgresql,mysql,supabase,django" height="40" alt="Node.js, Express, Prisma, PostgreSQL, MySQL, Supabase, Django" /> |
-| **E-commerce & Growth** | <img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify" /> <img src="https://img.shields.io/badge/OAuth%202.0%20%2B%20PKCE-007A00?style=for-the-badge" alt="OAuth 2.0 + PKCE" /> <img src="https://img.shields.io/badge/GA4-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Google Analytics 4" /> <img src="https://img.shields.io/badge/Meta%20Pixel-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Pixel" /> |
-| **AI Engineering** | <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" /> <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" /> <img src="https://img.shields.io/badge/MCP-007A00?style=for-the-badge" alt="Model Context Protocol" /> <img src="https://img.shields.io/badge/LLM%20Agents-00C853?style=for-the-badge" alt="LLM Agents" /> |
-| **DevOps & Quality** | <img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,jest,figma" height="40" alt="Docker, GitHub Actions, Git, GitHub, Jest, Figma" /> |
+| **Front-end (principal)** | React 19 · Next.js 16 · TypeScript · Tailwind CSS 4 |
+| **E-commerce** | Shopify Storefront, Cart e Customer Account APIs · OAuth 2.0 + PKCE · GA4 · Meta Pixel · Google Consent Mode v2 |
+| **Back-end e dados** | Node.js · Express · Prisma · PostgreSQL · Supabase (RLS) |
+| **Qualidade e entrega** | Jest · Testing Library · GitHub Actions · Docker · Conventional Commits |
+| **IA aplicada** | Claude Code · MCP · engenharia de prompt · harness e loop engineering · GitHub Copilot |
+| **Já trabalhei com** | Vue.js · Quasar · Flutter · Dart · Python |
 
-</div>
+## Projetos em destaque
 
-<br />
+### [Belezuura](https://belezuura.com.br) · em produção
 
-## 📌 Featured Projects
+E-commerce headless de beleza e moda. Catálogo, carrinho, checkout e conta do cliente sobre as APIs da Shopify, com login por OAuth 2.0 + PKCE e checkout que passa por três domínios (loja → Shopify → Mercado Pago).
 
-<div align="center">
-  <table>
-    <tr>
-      <td width="50%" valign="top">
-        <h3 align="center"><a href="https://belezuura.com.br">🛍️ Belezuura</a> <sup><code>PRODUCTION</code></sup></h3>
-        <p align="center">Headless Shopify e-commerce serving real customers — catalog, cart, checkout and auth. Docker multi-stage build, Caddy + auto TLS on VPS, Jest/Testing Library, Conventional Commits.</p>
-        <p align="center">
-          <img src="https://img.shields.io/badge/Next.js%2016-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 16" />
-          <img src="https://img.shields.io/badge/React%2019-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19" />
-          <img src="https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white" alt="Shopify" />
-        </p>
-      </td>
-      <td width="50%" valign="top">
-        <h3 align="center"><a href="https://github.com/ldickmann/e-receitasus">🏥 E-ReceitaSUS</a> <sup><code>v1.1.0</code></sup></h3>
-        <p align="center">Open-source digital prescription system for Brazil's SUS. Flutter app + Node.js/TypeScript API (Express · Prisma · PostgreSQL), JWT/JWKS, RLS, 3 CI/CD workflows and a formal security audit.</p>
-        <p align="center">
-          <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-          <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-          <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
-        </p>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top">
-        <h3 align="center"><a href="https://github.com/ldickmann/BelzAgent">🤖 BelzAgent</a></h3>
-        <p align="center">Multi-agent AI ecosystem for complex automation — LLM chain-of-thought reasoning and autonomous task execution.</p>
-        <p align="center">
-          <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-          <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-        </p>
-      </td>
-      <td width="50%" valign="top">
-        <h3 align="center"><a href="https://github.com/ldickmann/smash-burguer">🍔 Smash Burguer</a></h3>
-        <p align="center">Web app for artisanal burger delivery — menu browsing, ordering and online payments.</p>
-        <p align="center">
-          <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js" />
-          <img src="https://img.shields.io/badge/Quasar-050A14?style=flat-square&logo=quasar&logoColor=white" alt="Quasar" />
-        </p>
-      </td>
-    </tr>
-  </table>
-</div>
+- **SEO técnico e rastreamento:** sitemap dinâmico, SSR/SSG, Google Consent Mode v2 (LGPD), Meta Pixel, GA4 e feed do Merchant Center gerado pelo próprio Next.js.
+- **Infraestrutura:** build Docker multi-stage, Caddy com TLS automático em VPS própria e CI/CD com GitHub Actions (testes, build e deploy).
+- **Manutenção:** Jest e Testing Library, Conventional Commits e decisões de arquitetura registradas em ADRs.
 
-<br />
+`Next.js 16` `React 19` `TypeScript` `Tailwind CSS 4` `Shopify`
 
-## 💼 Professional Journey
+### [Smash Burguer](https://github.com/ldickmann/smash-burguer)
 
-<details>
-  <summary><b>Expand timeline</b></summary>
-  <br />
+Aplicação web de delivery de hambúrguer artesanal: cardápio, pedidos e pagamento online.
 
-  | Period | Role | Where |
-  |---|---|---|
-  | Nov 2025 → now | Frontend Developer & Co-Founder | **Belezuura** — headless e-commerce in production |
-  | Jun – Aug 2025 | Systems Developer (Intern → **Junior in 25 days**) | **Lesco Revestimentos** — React, TypeScript, Supabase (RLS) |
-  | Oct 2024 – Jan 2025 | Front-End Developer (Intern) | **Roos Corporation** — Vue.js/Quasar performance refactors |
-  | Dec 2023 – May 2024 | Front-End Developer (Freelance) | **Centro Esperança** — WCAG-compliant mental-health portal |
-  | 2015 – 2022 | Real-Estate Registration Specialist | 8 years · 500+ processes · the business-side foundation |
+`Vue.js` `Quasar` `JavaScript`
 
-</details>
+## Trajetória
 
-## 🎓 Certifications
+| Período | Papel | Onde |
+|---|---|---|
+| nov/2025 – atual | Desenvolvedor Front-End | **Belezuura** · e-commerce headless em produção |
+| jun – ago/2025 | Desenvolvedor de Sistemas (estágio → júnior em 26 dias) | **Lesco Revestimentos**, Itajaí/SC · React, TypeScript, Supabase (RLS) |
+| out/2024 – jan/2025 | Desenvolvedor Front-End (estágio) | **Roos Corporation**, Blumenau/SC · refatorações de performance em Vue.js/Quasar |
+| dez/2023 – mai/2024 | Desenvolvedor Front-End (freelancer) | **Centro Esperança**, Imbituba/SC · portal de saúde mental com foco em acessibilidade (WCAG), feito em dupla |
+| 2015 – 2022 | Despachante e assessor imobiliário (autônomo) | Blumenau/SC · registro de imóveis para loteadoras e imobiliárias |
 
-Verifiable credentials on [Credly](https://www.credly.com/users/lucasdickmann):
+## Certificações
 
-- **Google AI Essentials** — Google / Coursera (2025)
-- **Advanced React (81h)** & **Front-End Program (88h)** — Oracle ONE & Alura (2025)
-- **GitHub Copilot, Django & Python with AI** — Microsoft Learn (2024–2025)
-- **Generative AI in Action** — IBM SkillsBuild (2025)
-- **Advanced SQL with MySQL (36h)** — Oracle ONE & Alura (2025)
-- **Coders 24 (Back-End track)** — Santander Coders / Ada Tech (2024)
+Credenciais verificáveis no [Credly](https://www.credly.com/users/lucasdickmann).
 
-<br />
+- **Programa ONE** (6 formações, 325h) · Oracle Next Education e Alura · 2025
+- **Formação React G7** (81h) · Oracle Next Education e Alura · 2025
+- **Formação Front End G7** (88h) · Oracle Next Education e Alura · 2024
+- **Google Prompting Essentials** · Google · 2025
+- **Google AI Essentials** · Google · 2025
 
-## 🧊 3D Contribution Graph
+## Atividade no GitHub
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/ldickmann/ldickmann/main/profile-3d-contrib/profile-green-animate.svg" alt="Isometric 3D view of my GitHub contribution calendar" width="100%" />
-</div>
-
-<br />
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=ldickmann&hide_border=true&background=0d1117&ring=00C853&fire=00E676&currStreakLabel=00C853&currStreakNum=ffffff&sideLabels=c9d1d9&sideNums=00C853&dates=8b949e" alt="GitHub contribution streak" />
-</div>
-
-<br />
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/ldickmann/ldickmann/output/snake.svg" alt="Snake game animation eating my GitHub contributions" width="100%" />
-</div>
-
-<br />
-
-## 🌐 Let's Connect
-
-Looking for teams running **e-commerce or content platforms in production** that need someone who has already done the headless migration.
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/lucasdickmann">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:ldickmann12@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://belezuura.com.br">
-    <img src="https://img.shields.io/badge/Belezuura-00C853?style=for-the-badge&logo=shopify&logoColor=white" alt="Belezuura — live e-commerce" />
-  </a>
-  <a href="https://www.credly.com/users/lucasdickmann">
-    <img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly certifications" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ldickmann&mode=weekly&locale=pt_BR&hide_border=true&background=0D1117&ring=00C853&fire=00E676&currStreakLabel=00C853&currStreakNum=FFFFFF&sideLabels=C9D1D9&sideNums=00C853&dates=8B949E" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ldickmann&mode=weekly&locale=pt_BR&hide_border=true&background=FFFFFF&ring=007A00&fire=00A82D&currStreakLabel=007A00&currStreakNum=1F2328&sideLabels=1F2328&sideNums=007A00&dates=656D76" />
+    <img src="https://streak-stats.demolab.com?user=ldickmann&mode=weekly&locale=pt_BR&hide_border=true&background=0D1117&ring=00C853&fire=00E676&currStreakLabel=00C853&currStreakNum=FFFFFF&sideLabels=C9D1D9&sideNums=00C853&dates=8B949E" alt="Total de contribuições e sequência semanal de contribuições no GitHub" />
+  </picture>
 </div>
 
 <br />
 
 <div align="center">
-  <i>💬 "Good code is code someone else understands without asking you."</i>
-  <br /><br />
-  ⭐ Liked a project? Star it — and let's build something together.
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ldickmann/ldickmann/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ldickmann/ldickmann/output/snake.svg" />
+    <img src="https://raw.githubusercontent.com/ldickmann/ldickmann/output/snake.svg" alt="Animação da cobrinha percorrendo o calendário de contribuições" width="100%" />
+  </picture>
 </div>
+
+## Contato
+
+Para vaga ou projeto, o caminho mais rápido é o [LinkedIn](https://www.linkedin.com/in/lucasdickmann) ou o e-mail [ldickmann12@gmail.com](mailto:ldickmann12@gmail.com).
+
+<br />
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:007A00,50:00A82D,100:00C853&height=120&section=footer" alt="Footer banner" width="100%" />
+  <i>"Código bom é o que outra pessoa entende sem precisar te perguntar."</i>
 </div>
-
